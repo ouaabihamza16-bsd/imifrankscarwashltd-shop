@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://imifrankscarwashltd.shop/sitemap.xml

@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IMI Frank's Carwash | Hand car washing and cleaning in London</title>
+  <meta name="description" content="IMI Frank's Carwash is a London car washing and cleaning company. Exterior hand washes, interior cleans, full valets and wheel and tyre cleaning, all done by hand.">
+  <link rel="canonical" href="https://imifrankscarwashltd.shop/">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0B5FA5">
+  <link rel="icon" href="data:,">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="IMI Frank's Carwash">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="IMI Frank's Carwash | Hand car washing and cleaning in London">
+  <meta property="og:description" content="Exterior hand washes, interior cleans, full valets and wheel and tyre cleaning from IMI Frank's Carwash, based in London.">
+  <meta property="og:url" content="https://imifrankscarwashltd.shop/">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="IMI Frank's Carwash | Hand car washing and cleaning in London">
+  <meta name="twitter:description" content="Exterior hand washes, interior cleans, full valets and wheel and tyre cleaning from IMI Frank's Carwash, based in London.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              primary: '#0B5FA5',
+              accent: '#19C3E6',
+              dark: '#0F1E2E',
+              light: '#F2F8FC',
+              steel: '#8A99A8'
+            }
+          },
+          fontFamily: {
+            heading: ['Montserrat', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            sans: ['"Open Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/custom.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoWash",
+    "name": "IMI Frank's Carwash",
+    "legalName": "IMI FRANK'S CARWASH LTD",
+    "url": "https://imifrankscarwashltd.shop/",
+    "description": "Car washing and vehicle cleaning company based in London: exterior hand wash, interior clean, full valet, and wheel and tyre cleaning.",
+    "foundingDate": "2025-03-28",
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "Companies House company number",
+      "value": "16350617"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "London",
+      "addressCountry": "GB"
+    },
+    "makesOffer": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Exterior hand wash" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Interior clean" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Full valet" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Wheel and tyre cleaning" } }
+    ]
+  }
+  </script>
+</head>
+<body class="bg-white font-sans text-brand-dark antialiased">
+
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[100] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:font-semibold focus:text-brand-primary focus:shadow-lg">Skip to main content</a>
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-50 border-b border-brand-primary/10 bg-white/95 backdrop-blur">
+    <nav class="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-6 lg:px-8" aria-label="Main">
+      <a href="#top" class="font-heading text-lg font-extrabold tracking-tight sm:text-xl">
+        <span class="text-brand-dark">IMI Frank's</span> <span class="text-brand-primary">Carwash</span>
+      </a>
+
+      <ul class="hidden items-center gap-8 text-sm font-semibold md:flex">
+        <li><a href="#about" class="text-brand-dark/80 transition hover:text-brand-primary">About</a></li>
+        <li><a href="#services" class="text-brand-dark/80 transition hover:text-brand-primary">Services</a></li>
+        <li><a href="#why-us" class="text-brand-dark/80 transition hover:text-brand-primary">Why us</a></li>
+        <li><a href="#contact" class="inline-flex items-center rounded-full bg-brand-primary px-5 py-2.5 text-white transition hover:bg-brand-dark">Contact us</a></li>
+      </ul>
+
+      <button id="menu-toggle" type="button" class="inline-flex h-11 w-11 items-center justify-center rounded-lg text-brand-dark transition hover:bg-brand-light md:hidden" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg data-icon-open class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg data-icon-close class="hidden h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </nav>
+
+    <div id="mobile-menu" class="border-t border-brand-primary/10 bg-white md:hidden" hidden>
+      <ul class="mx-auto max-w-6xl space-y-1 px-5 py-3 sm:px-6">
+        <li><a href="#about" class="block rounded-lg px-3 py-3 font-semibold text-brand-dark hover:bg-brand-light">About</a></li>
+        <li><a href="#services" class="block rounded-lg px-3 py-3 font-semibold text-brand-dark hover:bg-brand-light">Services</a></li>
+        <li><a href="#why-us" class="block rounded-lg px-3 py-3 font-semibold text-brand-dark hover:bg-brand-light">Why us</a></li>
+        <li><a href="#contact" class="mt-2 block rounded-lg bg-brand-primary px-3 py-3 text-center font-semibold text-white hover:bg-brand-dark">Contact us</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section id="top" class="on-dark relative scroll-mt-20 overflow-hidden bg-gradient-to-br from-brand-dark via-brand-dark to-brand-primary text-white">
+      <div class="pointer-events-none absolute -right-24 -top-24 h-96 w-96 rounded-full bg-brand-accent/10 blur-3xl" aria-hidden="true"></div>
+      <div class="pointer-events-none absolute -bottom-32 -left-24 h-80 w-80 rounded-full bg-brand-primary/30 blur-3xl" aria-hidden="true"></div>
+
+      <div class="relative mx-auto grid max-w-6xl items-center gap-12 px-5 pb-24 pt-14 sm:px-6 md:grid-cols-2 md:pb-32 md:pt-20 lg:px-8">
+        <div>
+          <p class="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-3 py-1 text-sm font-semibold text-white">
+            <span class="h-2 w-2 rounded-full bg-brand-accent" aria-hidden="true"></span>
+            Based in London
+          </p>
+          <h1 class="mt-5 font-heading text-4xl font-extrabold leading-tight sm:text-5xl lg:text-6xl">
+            Careful hand car washing in&nbsp;London.
+          </h1>
+          <p class="mt-5 max-w-xl text-lg leading-relaxed text-white/90">
+            IMI Frank's Carwash washes and cleans cars by hand, inside and out. Choose an exterior hand wash, an interior clean, a wheel and tyre clean, or a full valet that covers the whole car.
+          </p>
+          <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+            <a href="#contact" class="inline-flex items-center justify-center rounded-full bg-brand-accent px-7 py-3.5 font-semibold text-brand-dark shadow-lg shadow-brand-dark/30 transition hover:bg-white">Contact us</a>
+            <a href="#services" class="inline-flex items-center justify-center rounded-full border border-white/40 px-7 py-3.5 font-semibold text-white transition hover:bg-white/10">Our services</a>
+          </div>
+        </div>
+
+        <!-- Illustration -->
+        <div class="mx-auto w-full max-w-md md:max-w-none">
+          <svg class="h-auto w-full" viewBox="0 0 480 330" role="img" aria-labelledby="hero-art-title">
+            <title id="hero-art-title">Illustration of a car covered in foam bubbles and water drops during a wash</title>
+            <defs>
+              <linearGradient id="carBody" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#FFFFFF"/>
+                <stop offset="1" stop-color="#D6EAF6"/>
+              </linearGradient>
+              <linearGradient id="carGlass" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#19C3E6" stop-opacity="0.9"/>
+                <stop offset="1" stop-color="#0B5FA5"/>
+              </linearGradient>
+            </defs>
+
+            <circle cx="245" cy="175" r="150" fill="#19C3E6" fill-opacity="0.1"/>
+            <circle cx="245" cy="175" r="110" fill="#19C3E6" fill-opacity="0.08"/>
+
+            <!-- ground shadow -->
+            <ellipse cx="252" cy="292" rx="200" ry="10" fill="#0F1E2E" fill-opacity="0.45"/>
+
+            <!-- body -->
+            <path d="M58 238 C58 208 70 196 98 192 L150 186 L192 146 C202 136 212 132 228 132 L316 132 C334 132 346 138 358 150 L392 186 L414 190 C436 194 446 206 446 226 L446 242 C446 252 440 258 430 258 L74 258 C64 258 58 252 58 242 Z" fill="url(#carBody)" stroke="#0F1E2E" stroke-width="4" stroke-linejoin="round"/>
+
+            <!-- windows -->
+            <path d="M176 182 L204 154 C210 148 216 146 226 146 L262 146 L262 182 Z" fill="url(#carGlass)"/>
+            <path d="M276 146 L314 146 C326 146 334 150 342 158 L368 182 L276 182 Z" fill="url(#carGlass)"/>
+            <path d="M214 150 L196 176" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="5" stroke-linecap="round"/>
+
+            <!-- details -->
+            <path d="M96 204 L430 204" stroke="#0B5FA5" stroke-width="4" stroke-linecap="round"/>
+            <path d="M268 186 L268 250" stroke="#8A99A8" stroke-width="3"/>
+            <rect x="228" y="214" width="24" height="6" rx="3" fill="#8A99A8"/>
+            <rect x="290" y="214" width="24" height="6" rx="3" fill="#8A99A8"/>
+            <rect x="62" y="212" width="20" height="10" rx="4" fill="#19C3E6"/>
+            <rect x="432" y="210" width="12" height="12" rx="3" fill="#0B5FA5"/>
+
+            <!-- wheels -->
+            <circle cx="136" cy="258" r="32" fill="#0F1E2E"/>
+            <circle cx="136" cy="258" r="16" fill="#8A99A8"/>
+            <circle cx="136" cy="258" r="6" fill="#0F1E2E"/>
+            <circle cx="372" cy="258" r="32" fill="#0F1E2E"/>
+            <circle cx="372" cy="258" r="16" fill="#8A99A8"/>
+            <circle cx="372" cy="258" r="6" fill="#0F1E2E"/>
+
+            <!-- foam on the roof -->
+            <g fill="#FFFFFF">
+              <circle cx="236" cy="130" r="11"/>
+              <circle cx="254" cy="122" r="14"/>
+              <circle cx="274" cy="126" r="12"/>
+              <circle cx="292" cy="130" r="9"/>
+              <circle cx="110" cy="190" r="8"/>
+              <circle cx="124" cy="186" r="10"/>
+              <circle cx="410" cy="190" r="7"/>
+            </g>
+
+            <!-- floating bubbles -->
+            <g class="bubble" fill="#FFFFFF" fill-opacity="0.18" stroke="#FFFFFF" stroke-width="2.5">
+              <circle cx="206" cy="96" r="13"/>
+              <circle cx="300" cy="84" r="10"/>
+              <circle cx="96" cy="146" r="9"/>
+            </g>
+            <g class="bubble bubble-delay-1" fill="#FFFFFF" fill-opacity="0.18" stroke="#FFFFFF" stroke-width="2.5">
+              <circle cx="262" cy="70" r="17"/>
+              <circle cx="420" cy="150" r="11"/>
+              <circle cx="170" cy="112" r="6"/>
+            </g>
+            <g class="bubble bubble-delay-2" fill="#FFFFFF" fill-opacity="0.18" stroke="#FFFFFF" stroke-width="2.5">
+              <circle cx="338" cy="104" r="7"/>
+              <circle cx="232" cy="40" r="8"/>
+              <circle cx="446" cy="120" r="6"/>
+            </g>
+
+            <!-- water drops -->
+            <g fill="#19C3E6">
+              <path d="M70 96 c7 9 10 15 10 20 a10 10 0 0 1 -20 0 c0 -5 3 -11 10 -20z"/>
+              <path d="M396 64 c6 8 8 13 8 17 a8 8 0 0 1 -16 0 c0 -4 2 -9 8 -17z"/>
+              <path d="M150 52 c5 7 7 11 7 14 a7 7 0 0 1 -14 0 c0 -3 2 -7 7 -14z"/>
+            </g>
+
+            <!-- shine -->
+            <path d="M430 62 l4 11 11 4 -11 4 -4 11 -4 -11 -11 -4 11 -4z" fill="#FFFFFF"/>
+            <path d="M40 200 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z" fill="#FFFFFF" fill-opacity="0.8"/>
+          </svg>
+        </div>
+      </div>
+
+      <svg class="absolute bottom-0 left-0 block h-12 w-full text-brand-light md:h-20" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="currentColor" d="M0 48c120 20 240 30 360 24s240-32 360-40 240-4 360 8 240 24 360 16V80H0z"/>
+      </svg>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="scroll-mt-20 bg-brand-light py-16 md:py-24" aria-labelledby="about-title">
+      <div class="mx-auto grid max-w-6xl gap-10 px-5 sm:px-6 md:grid-cols-5 md:gap-12 lg:px-8">
+        <div class="md:col-span-3">
+          <p class="text-sm font-bold uppercase tracking-widest text-brand-primary">About us</p>
+          <h2 id="about-title" class="mt-3 font-heading text-3xl font-extrabold leading-tight text-brand-dark sm:text-4xl">A London car wash company that keeps things simple</h2>
+          <div class="mt-6 space-y-4 text-lg leading-relaxed text-brand-dark/80">
+            <p>IMI FRANK'S CARWASH LTD is a car washing and vehicle cleaning company based in London. We clean cars by hand, from the bodywork and glass to the seats, carpets and wheels.</p>
+            <p>The company was incorporated on 28 March 2025 and is registered in England and Wales with Companies House under company number 16350617.</p>
+            <p>Our list of services is short and clear, so it's easy to see what each one includes and pick the one your car needs.</p>
+          </div>
+        </div>
+
+        <div class="md:col-span-2">
+          <div class="rounded-2xl border border-brand-primary/10 bg-white p-6 shadow-sm sm:p-8">
+            <h3 class="font-heading text-lg font-bold text-brand-dark">What we look after</h3>
+            <ul class="mt-5 space-y-4 text-brand-dark/80">
+              <li class="flex gap-3">
+                <svg class="mt-0.5 h-5 w-5 flex-none text-brand-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+                <span>Bodywork, glass and exterior trim</span>
+              </li>
+              <li class="flex gap-3">
+                <svg class="mt-0.5 h-5 w-5 flex-none text-brand-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+                <span>Seats, carpets and mats</span>
+              </li>
+              <li class="flex gap-3">
+                <svg class="mt-0.5 h-5 w-5 flex-none text-brand-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+                <span>Dashboard and interior surfaces</span>
+              </li>
+              <li class="flex gap-3">
+                <svg class="mt-0.5 h-5 w-5 flex-none text-brand-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+                <span>Wheels, arches and tyres</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="scroll-mt-20 bg-white py-16 md:py-24" aria-labelledby="services-title">
+      <div class="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <p class="text-sm font-bold uppercase tracking-widest text-brand-primary">Services</p>
+          <h2 id="services-title" class="mt-3 font-heading text-3xl font-extrabold leading-tight text-brand-dark sm:text-4xl">Four straightforward services, all done by hand</h2>
+          <p class="mt-4 text-lg leading-relaxed text-brand-dark/80">Pick a single service for the part of the car that needs it, or a full valet for the whole thing.</p>
+        </div>
+
+        <div class="mt-12 grid gap-6 md:grid-cols-2">
+
+          <!-- Exterior hand wash -->
+          <article class="rounded-2xl border border-brand-primary/10 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg sm:p-8">
+            <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-brand-light text-brand-primary ring-1 ring-brand-primary/10">
+              <svg class="h-8 w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 18v-4l2.2-4.4A2 2 0 0 1 7 8.5h10a2 2 0 0 1 1.8 1.1L21 14v4"/>
+                <path d="M3 14h18"/>
+                <circle cx="7" cy="18" r="1.8"/>
+                <circle cx="17" cy="18" r="1.8"/>
+                <path d="M9 1.8c1 1.3 1.5 2.2 1.5 2.9a1.5 1.5 0 0 1-3 0c0-.7.5-1.6 1.5-2.9z"/>
+                <path d="M15 1.8c1 1.3 1.5 2.2 1.5 2.9a1.5 1.5 0 0 1-3 0c0-.7.5-1.6 1.5-2.9z"/>
+              </svg>
+            </div>
+            <h3 class="mt-5 font-heading text-xl font-bold text-brand-dark">Exterior hand wash</h3>
+            <p class="mt-3 leading-relaxed text-brand-dark/80">The bodywork, glass and trim are washed by hand. A good choice for keeping a car looking clean and tidy between deeper cleans.</p>
+            <ul class="mt-5 space-y-2 text-sm text-brand-dark/80">
+              <li class="flex gap-2"><svg class="mt-0.5 h-4 w-4 flex-none text-brand-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Bodywork washed by hand</li>
+              <li class="flex gap-2"><svg class="mt-0.5 h-4 w-4 flex-none text-brand-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Windows and glass</li>
+              <li class="flex gap-2"><svg class="mt-0.5 h-4 w-4 flex-none text-brand-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Exterior trim</li>
+            </ul>
+          </article>
+
+          <!-- Interior clean -->
+          <article class="rounded-2xl border border-brand-primary/10 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg sm:p-8">
+            <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-brand-light text-brand-primary ring-1 ring-brand-primary/10">
+              <svg class="h-8 w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 4.6A1.6 1.6 0 0 1 8.6 3h3.8a1.6 1.6 0 0 1 1.6 1.8L13 13H8.2z"/>
+                <path d="M5.5 13h11a1.5 1.5 0 0 1 1.5 1.5V17H7a1.5 1.5 0 0 1-1.5-1.5z"/>
+                <path d="M8.5 17v4M15.5 17v4"/>
+                <path d="M19 3v4M17 5h4"/>
+              </svg>
+            </div>
+            <h3 class="mt-5 font-heading text-xl font-bold text-brand-dark">Interior clean</h3>
+            <p class="mt-3 leading-relaxed text-brand-dark/80">Seats, carpets and mats are vacuumed, and the dashboard and surfaces are wiped down, so the inside of the car feels as fresh as the outside looks.</p>
+            <ul class="mt-5 space-y-2 text-sm text-brand-dark/80">
+              <li class="flex gap-2"><svg class="mt-0.5 h-4 w-4 flex-none text-brand-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Seats and carpets vacuumed</li>
+              <li class="flex gap-2"><svg class="mt-0.5 h-4 w-4 flex-none text-brand-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Mats cleaned</li>
+              <li class="flex gap-2"><svg class="mt-0.5 h-4 w-4 flex-none text-brand-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Dashboard and surfaces wiped down</li>
+            </ul>
+          </article>
+
+          <!-- Full valet -->
+          <article class="rounded-2xl border border-brand-primary/10 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg sm:p-8">
+            <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-brand-light text-brand-primary ring-1 ring-brand-primary/10">
+              <svg class="h-8 w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M11 3l1.9 5.1L18 10l-5.1 1.9L11 17l-1.9-5.1L4 10l5.1-1.9z"/>
+                <path d="M19 14l.8 2.2L22 17l-2.2.8L19 20l-.8-2.2L16 17l2.2-.8z"/>
+                <path d="M5 17v4M3 19h4"/>
+              </svg>
+            </div>
+            <h3 class="mt-5 font-heading text-xl font-bold text-brand-dark">Full valet</h3>
+            <p class="mt-3 leading-relaxed text-brand-dark/80">An inside-and-out clean for cars that need more than a quick wash. It brings the exterior hand wash, the interior clean and the wheels together in one visit.</p>
+            <ul class="mt-5 space-y-2 text-sm text-brand-dark/80">
+              <li class="flex gap-2"><svg class="mt-0.5 h-4 w-4 flex-none text-brand-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Exterior hand wash</li>
+              <li class="flex gap-2"><svg class="mt-0.5 h-4 w-4 flex-none text-brand-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Interior clean</li>
+              <li class="flex gap-2"><svg class="mt-0.5 h-4 w-4 flex-none text-brand-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Wheels and tyres</li>
+            </ul>
+          </article>
+
+          <!-- Wheels and tyres -->
+          <article class="rounded-2xl border border-brand-primary/10 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg sm:p-8">
+            <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-brand-light text-brand-primary ring-1 ring-brand-primary/10">
+              <svg class="h-8 w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/>
+                <circle cx="12" cy="12" r="5"/>
+                <circle cx="12" cy="12" r="1.4"/>
+                <path d="M12 7v3.6M12 13.4V17M7 12h3.6M13.4 12H17"/>
+              </svg>
+            </div>
+            <h3 class="mt-5 font-heading text-xl font-bold text-brand-dark">Wheels and tyres</h3>
+            <p class="mt-3 leading-relaxed text-brand-dark/80">Wheels and arches are cleaned and the tyres are dressed, giving the car a neat finish from the ground up.</p>
+            <ul class="mt-5 space-y-2 text-sm text-brand-dark/80">
+              <li class="flex gap-2"><svg class="mt-0.5 h-4 w-4 flex-none text-brand-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Wheels cleaned</li>
+              <li class="flex gap-2"><svg class="mt-0.5 h-4 w-4 flex-none text-brand-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Wheel arches cleaned</li>
+              <li class="flex gap-2"><svg class="mt-0.5 h-4 w-4 flex-none text-brand-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Tyres dressed</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Why us / key facts -->
+    <section id="why-us" class="on-dark scroll-mt-20 bg-brand-dark py-16 text-white md:py-24" aria-labelledby="why-title">
+      <div class="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <p class="text-sm font-bold uppercase tracking-widest text-brand-accent">Why us</p>
+          <h2 id="why-title" class="mt-3 font-heading text-3xl font-extrabold leading-tight sm:text-4xl">Why choose IMI Frank's Carwash</h2>
+          <p class="mt-4 text-lg leading-relaxed text-white/80">No big promises. Just the plain facts about who we are and how we work.</p>
+        </div>
+
+        <div class="mt-12 grid gap-6 md:grid-cols-3">
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-accent/15 text-brand-accent">
+              <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="11" width="16" height="9" rx="2.5"/>
+                <circle cx="8" cy="7" r="2"/>
+                <circle cx="13.5" cy="5" r="1.5"/>
+                <circle cx="17.5" cy="7.5" r="1"/>
+              </svg>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold">Done by hand</h3>
+            <p class="mt-2 leading-relaxed text-white/80">Every service on this page is carried out by hand, from the first rinse to the tyre dressing.</p>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-accent/15 text-brand-accent">
+              <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 17v-4l2.2-4.4A2 2 0 0 1 7 7.5h10a2 2 0 0 1 1.8 1.1L21 13v4"/>
+                <path d="M3 13h18M9 7.5v5.5M15 7.5v5.5"/>
+                <circle cx="7" cy="17" r="1.8"/>
+                <circle cx="17" cy="17" r="1.8"/>
+              </svg>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold">Inside and out</h3>
+            <p class="mt-2 leading-relaxed text-white/80">Choose one service for the part of the car that needs it, or a full valet that covers the whole car.</p>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-accent/15 text-brand-accent">
+              <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M10 6h10M10 12h10M10 18h10"/>
+                <path d="M4 6l1.2 1.2L7.5 5M4 12l1.2 1.2L7.5 11M4 18l1.2 1.2L7.5 17"/>
+              </svg>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold">Clear and simple</h3>
+            <p class="mt-2 leading-relaxed text-white/80">A local London business with four plainly described services, so you know what each one covers.</p>
+          </div>
+        </div>
+
+        <div class="mt-12 rounded-2xl border border-white/10 bg-white/5 p-6 sm:p-8">
+          <h3 class="font-heading text-lg font-bold">Key facts</h3>
+          <dl class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <div>
+              <dt class="text-sm font-semibold uppercase tracking-wider text-brand-accent">Legal name</dt>
+              <dd class="mt-1 text-white">IMI FRANK'S CARWASH LTD</dd>
+            </div>
+            <div>
+              <dt class="text-sm font-semibold uppercase tracking-wider text-brand-accent">Company number</dt>
+              <dd class="mt-1 text-white">16350617</dd>
+            </div>
+            <div>
+              <dt class="text-sm font-semibold uppercase tracking-wider text-brand-accent">Incorporated</dt>
+              <dd class="mt-1 text-white">28 March 2025</dd>
+            </div>
+            <div>
+              <dt class="text-sm font-semibold uppercase tracking-wider text-brand-accent">Registered in</dt>
+              <dd class="mt-1 text-white">England and Wales</dd>
+            </div>
+            <div>
+              <dt class="text-sm font-semibold uppercase tracking-wider text-brand-accent">Based in</dt>
+              <dd class="mt-1 text-white">London</dd>
+            </div>
+            <div>
+              <dt class="text-sm font-semibold uppercase tracking-wider text-brand-accent">Services</dt>
+              <dd class="mt-1 text-white">Exterior hand wash, interior clean, full valet, wheels and tyres</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="scroll-mt-20 bg-brand-light py-16 md:py-24" aria-labelledby="contact-title">
+      <div class="mx-auto grid max-w-6xl gap-10 px-5 sm:px-6 md:grid-cols-2 md:gap-12 lg:px-8">
+        <div>
+          <p class="text-sm font-bold uppercase tracking-widest text-brand-primary">Contact</p>
+          <h2 id="contact-title" class="mt-3 font-heading text-3xl font-extrabold leading-tight text-brand-dark sm:text-4xl">Get in touch by post</h2>
+          <p class="mt-4 text-lg leading-relaxed text-brand-dark/80">You can contact IMI FRANK'S CARWASH LTD by writing to our registered office. We'll read your letter and get back to you.</p>
+          <h3 class="mt-8 font-heading text-lg font-bold text-brand-dark">Helpful things to include</h3>
+          <ul class="mt-4 space-y-3 text-brand-dark/80">
+            <li class="flex gap-3">
+              <svg class="mt-0.5 h-5 w-5 flex-none text-brand-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+              <span>Your name</span>
+            </li>
+            <li class="flex gap-3">
+              <svg class="mt-0.5 h-5 w-5 flex-none text-brand-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+              <span>Your car and the service you're interested in</span>
+            </li>
+            <li class="flex gap-3">
+              <svg class="mt-0.5 h-5 w-5 flex-none text-brand-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+              <span>How you'd like us to reply</span>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="rounded-2xl border border-brand-primary/10 bg-white p-6 shadow-sm sm:p-8">
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-light text-brand-primary ring-1 ring-brand-primary/10">
+              <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="M3.5 6.5l8.5 6 8.5-6"/>
+              </svg>
+            </div>
+            <h3 class="mt-5 font-heading text-lg font-bold text-brand-dark">Registered office (postal address)</h3>
+            <address class="mt-3 text-lg not-italic leading-relaxed text-brand-dark">
+              IMI FRANK'S CARWASH LTD<br>
+              13a Hallswelle Road<br>
+              London NW11 0DH
+            </address>
+            <p class="mt-5 rounded-xl bg-brand-light p-4 text-sm leading-relaxed text-brand-dark/80">This is our registered office for post only. It is not a car wash site, so please don't bring vehicles to this address.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="on-dark border-t-4 border-brand-primary bg-brand-dark text-white/80">
+    <div class="mx-auto max-w-6xl px-5 py-12 sm:px-6 lg:px-8">
+      <div class="flex flex-col gap-8 md:flex-row md:items-start md:justify-between">
+        <div>
+          <a href="#top" class="font-heading text-xl font-extrabold tracking-tight">
+            <span class="text-white">IMI Frank's</span> <span class="text-brand-accent">Carwash</span>
+          </a>
+          <p class="mt-2 max-w-sm">Hand car washing and cleaning, based in London.</p>
+        </div>
+        <nav aria-label="Footer">
+          <ul class="flex flex-wrap gap-x-6 gap-y-3 font-semibold">
+            <li><a href="#about" class="hover:text-white">About</a></li>
+            <li><a href="#services" class="hover:text-white">Services</a></li>
+            <li><a href="#why-us" class="hover:text-white">Why us</a></li>
+            <li><a href="#contact" class="hover:text-white">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="mt-10 border-t border-white/10 pt-8 text-sm leading-relaxed">
+        <p>IMI FRANK'S CARWASH LTD is a private limited company registered in England and Wales, company number 16350617. Registered office: 13a Hallswelle Road, London NW11 0DH.</p>
+        <div class="mt-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <p>&copy; <span id="year">2026</span> IMI FRANK'S CARWASH LTD. All rights reserved.</p>
+          <div class="flex flex-wrap gap-x-6 gap-y-2">
+            <button type="button" class="font-semibold underline-offset-4 hover:text-white hover:underline" data-open-modal="privacy-modal">Privacy Policy</button>
+            <button type="button" class="font-semibold underline-offset-4 hover:text-white hover:underline" data-open-modal="terms-modal">Terms of Service</button>
+            <a href="#top" class="font-semibold underline-offset-4 hover:text-white hover:underline">Back to top</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Privacy Policy -->
+  <dialog id="privacy-modal" class="m-auto w-[min(42rem,calc(100%-2rem))] rounded-2xl bg-white p-0 text-brand-dark shadow-2xl" aria-labelledby="privacy-title">
+    <div class="flex max-h-[85vh] flex-col">
+      <div class="flex items-start justify-between gap-4 border-b border-brand-primary/10 px-6 py-4">
+        <h2 id="privacy-title" class="font-heading text-xl font-bold">Privacy Policy</h2>
+        <button type="button" class="inline-flex h-10 w-10 flex-none items-center justify-center rounded-lg hover:bg-brand-light" data-close-modal aria-label="Close privacy policy">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="space-y-4 overflow-y-auto px-6 py-5 text-sm leading-relaxed text-brand-dark/80">
+        <p class="text-xs font-semibold uppercase tracking-wider text-brand-primary">Last updated: 28 November 2026</p>
+
+        <h3 class="font-heading text-base font-bold text-brand-dark">Who runs this website</h3>
+        <p>This website is run by IMI FRANK'S CARWASH LTD, a private limited company registered in England and Wales (company number 16350617). We are the controller for the limited personal data described here. You can contact us by post at our registered office, which is shown in the Contact section and the footer of this page.</p>
+
+        <h3 class="font-heading text-base font-bold text-brand-dark">Hosting</h3>
+        <p>This site is hosted on GitHub Pages, a service run by GitHub, Inc. When you visit, GitHub may log technical information such as your IP address, browser type and the pages you request, to keep the service secure and working. You can read more in <a class="font-semibold text-brand-primary underline underline-offset-2" href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener" target="_blank">GitHub's privacy statement</a>.</p>
+
+        <h3 class="font-heading text-base font-bold text-brand-dark">Outside resources this site loads</h3>
+        <p>To display the page, your browser loads the Tailwind CSS framework from cdn.tailwindcss.com and the Montserrat and Open Sans fonts from Google Fonts (fonts.googleapis.com and fonts.gstatic.com). These providers receive your IP address and basic browser details so they can send the files. We don't use any other outside services.</p>
+
+        <h3 class="font-heading text-base font-bold text-brand-dark">Cookies and tracking</h3>
+        <p>We don't set cookies, and we don't use analytics, advertising or tracking tools of any kind.</p>
+
+        <h3 class="font-heading text-base font-bold text-brand-dark">Contacting us</h3>
+        <p>There is no contact form on this website, so nothing you type is collected or stored by the site. If you write to us by post, we use the details in your letter only to reply and deal with your enquiry. Our lawful basis is our legitimate interest in answering you, or taking steps you ask for before agreeing a service. We keep these details only for as long as we need them for that purpose and for any records the law requires.</p>
+
+        <h3 class="font-heading text-base font-bold text-brand-dark">Your rights</h3>
+        <p>Under the UK GDPR and the Data Protection Act 2018 you can ask for a copy of the personal data we hold about you, ask us to correct or delete it, ask us to restrict or stop using it, and object to how we use it. To use any of these rights, write to us at our registered office. If you're unhappy with how we've handled your data, you can complain to the Information Commissioner's Office at <a class="font-semibold text-brand-primary underline underline-offset-2" href="https://ico.org.uk/" rel="noopener" target="_blank">ico.org.uk</a>.</p>
+
+        <h3 class="font-heading text-base font-bold text-brand-dark">Changes</h3>
+        <p>We may update this policy from time to time. The date at the top shows when it last changed.</p>
+      </div>
+      <div class="border-t border-brand-primary/10 px-6 py-4 text-right">
+        <button type="button" class="rounded-full bg-brand-primary px-5 py-2 text-sm font-semibold text-white hover:bg-brand-dark" data-close-modal>Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Terms of Service -->
+  <dialog id="terms-modal" class="m-auto w-[min(42rem,calc(100%-2rem))] rounded-2xl bg-white p-0 text-brand-dark shadow-2xl" aria-labelledby="terms-title">
+    <div class="flex max-h-[85vh] flex-col">
+      <div class="flex items-start justify-between gap-4 border-b border-brand-primary/10 px-6 py-4">
+        <h2 id="terms-title" class="font-heading text-xl font-bold">Terms of Service</h2>
+        <button type="button" class="inline-flex h-10 w-10 flex-none items-center justify-center rounded-lg hover:bg-brand-light" data-close-modal aria-label="Close terms of service">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="space-y-4 overflow-y-auto px-6 py-5 text-sm leading-relaxed text-brand-dark/80">
+        <p class="text-xs font-semibold uppercase tracking-wider text-brand-primary">Last updated: 28 November 2026</p>
+
+        <h3 class="font-heading text-base font-bold text-brand-dark">About these terms</h3>
+        <p>These terms cover your use of imifrankscarwashltd.shop, which is run by IMI FRANK'S CARWASH LTD, a private limited company registered in England and Wales (company number 16350617). By using the site, you accept these terms.</p>
+
+        <h3 class="font-heading text-base font-bold text-brand-dark">Information only</h3>
+        <p>This website gives general information about our car washing and cleaning services. It is not an offer or a contract. The details of any service are agreed with us directly before any work is done.</p>
+
+        <h3 class="font-heading text-base font-bold text-brand-dark">Accuracy</h3>
+        <p>We try to keep the information on this site accurate and up to date, but we can't promise it is always complete or current. We may change or remove content at any time.</p>
+
+        <h3 class="font-heading text-base font-bold text-brand-dark">Our liability</h3>
+        <p>As far as the law allows, we are not liable for any loss or damage that comes from using this website or relying on its content. Nothing in these terms limits or excludes any liability that cannot be limited or excluded by law, such as liability for death or personal injury caused by negligence, or for fraud.</p>
+
+        <h3 class="font-heading text-base font-bold text-brand-dark">Content on this site</h3>
+        <p>The text, design and graphics on this site belong to IMI FRANK'S CARWASH LTD. You may view and print pages for your own personal use, but please don't copy or reuse them for other purposes without our permission.</p>
+
+        <h3 class="font-heading text-base font-bold text-brand-dark">Links to other websites</h3>
+        <p>Where we link to other websites, we do so for convenience only. We are not responsible for their content or how they handle your data.</p>
+
+        <h3 class="font-heading text-base font-bold text-brand-dark">Governing law</h3>
+        <p>These terms are governed by the law of England and Wales, and the courts of England and Wales have jurisdiction over any dispute about them.</p>
+
+        <h3 class="font-heading text-base font-bold text-brand-dark">Questions</h3>
+        <p>If you have a question about these terms, please write to us at our registered office.</p>
+      </div>
+      <div class="border-t border-brand-primary/10 px-6 py-4 text-right">
+        <button type="button" class="rounded-full bg-brand-primary px-5 py-2 text-sm font-semibold text-white hover:bg-brand-dark" data-close-modal>Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
